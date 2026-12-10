@@ -16,8 +16,7 @@ let package = Package(
         .package(url: "https://github.com/Tap-Payments/TapAdditionsKitV2.git", from: "0.0.21"),
         .package(url: "https://github.com/Tap-Payments/TapApplicationV2.git", from: "0.0.6"),
         .package(url: "https://github.com/Tap-Payments/CommonDataModelsKit-iOS.git", from: "1.0.151"),
-        .package(url: "https://github.com/Tap-Payments/TapCardVlidatorKit-iOS.git", from: "1.0.24"),
-        .package(url: "https://github.com/TakeScoop/SwiftyRSA.git", from: "1.7.0")
+        .package(url: "https://github.com/Tap-Payments/TapCardVlidatorKit-iOS.git", from: "1.0.24")
     ],
     targets: [
         .target(
@@ -26,8 +25,7 @@ let package = Package(
                 .product(name: "TapAdditionsKitV2", package: "TapAdditionsKitV2"),
                 .product(name: "TapApplicationV2", package: "TapApplicationV2"),
                 .product(name: "CommonDataModelsKit_iOS", package: "CommonDataModelsKit-iOS"),
-                .product(name: "TapCardVlidatorKit-iOS", package: "TapCardVlidatorKit-iOS"),
-                "SwiftyRSA"
+                .product(name: "TapCardVlidatorKit-iOS", package: "TapCardVlidatorKit-iOS")
             ],
             path: "TapNetworkKit-iOS/TapNetworkKit-iOS/Source/Core"
         )
