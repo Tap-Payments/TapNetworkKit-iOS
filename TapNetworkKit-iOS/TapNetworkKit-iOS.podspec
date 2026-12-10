@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "TapNetworkKit-iOS"
-  spec.version      = "1.0.14"
+  spec.version      = "1.0.19"
   spec.summary      = "Tap Network KIT is an on the shelf kit for dynamic solution for network and api management an iOS app."
 
   # This description is used to generate tags and improve search results.
@@ -62,7 +62,7 @@ Pod::Spec.new do |spec|
   #  the deployment target. You can optionally include the target after the platform.
   #
 
-  spec.platform     = :ios, "12.0"
+  spec.platform     = :ios, "15.0"
   spec.swift_versions = '4.0'
 
   #  When using multiple platforms
