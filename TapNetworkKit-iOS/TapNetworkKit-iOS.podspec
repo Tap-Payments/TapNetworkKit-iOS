@@ -137,7 +137,6 @@ Pod::Spec.new do |spec|
   spec.dependency "TapAdditionsKitV2"
   spec.dependency "CommonDataModelsKit-iOS"
   spec.dependency "TapCardVlidatorKit-iOS"
-  spec.dependency "SwiftyRSA"
   spec.dependency "TapApplicationV2"
 
 
