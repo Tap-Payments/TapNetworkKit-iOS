@@ -10,15 +10,21 @@ A SDK that provides an interface to manage network and api calls inside tap apis
 
 To use the SDK the following requirements must be met:
 
-1. **Xcode 11.0** or newer
-2. **Swift 4.0** or newer (preinstalled with Xcode)
-3. Deployment target SDK for the app: **iOS 12.0** or later
+| | Version |
+|---|---|
+| Latest release | **1.0.19** with Swift Package Manager. The last CocoaPods version is **1.0.14**; CocoaPods trunk became read-only in December 2026. |
+| Minimum iOS | 15.0 |
+| Xcode | 15 or later |
 
 
 
 ## Installation
 
 ------
+
+### Installation with Swift Package Manager
+
+Add `https://github.com/Tap-Payments/TapNetworkKit-iOS.git` with **Up to Next Major Version** from `1.0.19`, and add the `TapNetworkKit_iOS` library to your target.
 
 ### Installation with CocoaPods
 
@@ -31,17 +37,17 @@ $ gem install cocoapods
 
 ### Podfile
 
-To integrate goSellSDK into your Xcode project using CocoaPods, specify it in your `Podfile`:
+To integrate TapNetworkKit-iOS into your Xcode project using CocoaPods, specify it in your `Podfile`:
 
 ```
-platform :ios, '12.0'
+platform :ios, '15.0'
 use_frameworks!
 
 source 'https://github.com/CocoaPods/Specs.git'
 
 target 'MyApp' do
     
-    pod 'TapUIKit-iOS'
+    pod 'TapNetworkKit-iOS'
 
 end
 ```
